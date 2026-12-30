@@ -36,9 +36,9 @@
 {"no":29,"name":"ASCENCION HILLS SUBD.","fares":[[40,70,105,140],[45,80,120,160],[55,100,150,200]]},
 {"no":30,"name":"BLESSED HILLS","fares":[[40,70,105,140],[45,80,120,160],[55,100,150,200]]},
 {"no":31,"name":"SUNNY VILLE","fares":[[40,70,105,140],[45,80,120,160],[55,100,150,200]]},
-{"no":32,"name":"SITIO LABAHAN-LOOB","fares":[[40,70,105,140],[45,80,120,160],[55,100,150,200]]}
-]},
+{"no":33,"name":"SITIO LABAHAN","fares":[[55,70,105,140],[60,80,120,160],[70,100,150,200]]},
 {"no":34,"name":"ANHS (KALAYAAN)","fares":[[40,60,85,100],[45,70,100,120],[55,90,130,160]]}
+]},
 {"id":"nltoda","code":"NLTODA","terminal":"Nieves/Luxury Terminal","note":"","sheets":["nltoda"],"destinations":[
 {"no":1,"name":"CEMETERY","fares":[[20,30,45,60],[25,40,60,80],[35,60,90,120]]},
 {"no":2,"name":"AES/JGES","fares":[[25,40,45,60],[30,50,60,80],[40,70,90,120]]},
